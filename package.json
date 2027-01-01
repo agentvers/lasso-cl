@@ -1,0 +1,9 @@
+{
+  "name": "lasso",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": { "build": "node scripts/build.mjs", "test": "node --test test/engine.test.mjs", "test:browser": "xvfb-run -a python3 test/browser.py" },
+  "devDependencies": { "jsdom": "24.1.3" }
+}

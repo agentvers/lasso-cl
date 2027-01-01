@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lasso</title>
+  <link rel="stylesheet" href="panel.css">
+</head>
+<body>
+  <div class="shell-top">
+    <header id="hdr">
+      <div class="site">
+        <span id="favicon" class="fav" aria-hidden="true"></span>
+        <div class="site-text">
+          <div class="site-row">
+            <div id="siteName" class="site-name">Lasso</div>
+            <span class="local-badge" title="Zero network requests — everything runs locally in Chrome">Local only</span>
+          </div>
+          <div id="siteMeta" class="muted">Open a web page to scan or run a recipe.</div>
+        </div>
+      </div>
+      <button id="inspectToggle" class="inspect-toggle" type="button" aria-pressed="false" title="Select an element on the page">
+        <span class="inspect-ico" aria-hidden="true"></span><span id="inspectLabel">Select</span>
+      </button>
+    </header>
+    <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+  </div>
+  <main id="workspace"></main>
+  <script type="module" src="panel.js"></script>
+</body>
+</html>
+
+
